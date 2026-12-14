@@ -1,0 +1,285 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,600&display=swap');
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #10282C;
+    color: #E5F2F2;
+    line-height: 1.6;
+}
+
+.container {
+    width: 90%;
+    max-width: 1150px;
+    margin: 0 auto;
+}
+
+.header {
+    background-color: #0A1D20;
+    border-bottom: 2px solid #285057;
+    padding: 18px 0;
+}
+
+.header-content {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    min-height: 48px;
+}
+
+.logo {
+    font-family: "Cormorant Garamond", Georgia, serif;
+    font-size: 38px;
+    font-weight: 600;
+    font-style: italic;
+    letter-spacing: 1px;
+    color: #70D5CC;
+    text-align: center;
+    line-height: 1.2;
+}
+
+/* Shopping cart button */
+
+.cart-button {
+    position: absolute;
+    right: 0;
+    white-space: nowrap;
+}
+
+button {
+    padding: 10px 18px;
+    border: 1px solid #54B8B0;
+    border-radius: 5px;
+    background-color: #176B70;
+    color: #FFFFFF;
+    font-size: 15px;
+    cursor: pointer;
+    transition: background-color 0.2s ease,
+                border-color 0.2s ease;
+}
+
+button:hover:not(:disabled) {
+    background-color: #21878A;
+    border-color: #82D8D0;
+}
+
+button:focus-visible {
+    outline: 2px solid #9BE7DF;
+    outline-offset: 3px;
+}
+
+button:disabled {
+    background-color: #354C50;
+    border-color: #52686B;
+    color: #C1CECF;
+    cursor: not-allowed;
+}
+
+.welcome {
+    text-align: center;
+    padding: 42px 15px;
+    background-color: #17383D;
+    margin-top: 28px;
+    border-radius: 8px;
+    border: 1px solid #2E5B60;
+}
+
+.welcome h2 {
+    font-size: 30px;
+    color: #FFFFFF;
+    margin-bottom: 8px;
+}
+
+.welcome p {
+    color: #C5DEDE;
+}
+
+.lessons-section {
+    padding: 35px 0;
+}
+
+.section-heading {
+    margin-bottom: 20px;
+}
+
+.section-heading h2 {
+    font-size: 25px;
+    color: #FFFFFF;
+}
+
+.section-heading p {
+    color: #C5DEDE;
+}
+
+.sorting {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 25px;
+}
+
+.sorting label {
+    font-weight: bold;
+    color: #E5F2F2;
+}
+
+select,
+input {
+    padding: 10px;
+    border: 1px solid #52777A;
+    border-radius: 5px;
+    background-color: #17383D;
+    color: #FFFFFF;
+    font-size: 15px;
+}
+
+select:focus,
+input:focus {
+    outline: 2px solid #70D5CC;
+    outline-offset: 2px;
+}
+
+select option {
+    background-color: #17383D;
+    color: #FFFFFF;
+}
+
+input::placeholder {
+    color: #B1C8C9;
+    opacity: 1;
+}
+
+.lessons-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.lesson-card {
+    border: 1px solid #2E5B60;
+    border-radius: 8px;
+    padding: 22px;
+    background-color: #17383D;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.18);
+    transition: transform 0.2s ease,
+                box-shadow 0.2s ease,
+                border-color 0.2s ease;
+}
+
+.lesson-card:hover {
+    transform: translateY(-3px);
+    border-color: #54B8B0;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.28);
+}
+
+.lesson-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 58px;
+    height: 58px;
+    margin-bottom: 12px;
+    border-radius: 8px;
+    background-color: #214A4F;
+    font-size: 34px;
+}
+
+.lesson-card h3 {
+    color: #FFFFFF;
+    font-size: 20px;
+    margin-bottom: 8px;
+}
+
+.lesson-card p {
+    margin-bottom: 6px;
+    color: #D0E2E2;
+}
+
+.lesson-price {
+    font-size: 19px;
+    font-weight: bold;
+    color: #70D5CC;
+    margin: 12px 0;
+}
+
+.lesson-spaces {
+    margin-bottom: 15px;
+}
+
+.cart-section {
+    padding: 30px 0;
+    border-top: 1px solid #2E5B60;
+}
+
+.cart-section h2,
+.cart-section h3 {
+    color: #FFFFFF;
+    margin-bottom: 15px;
+}
+
+.cart-section p {
+    color: #D0E2E2;
+}
+
+.cart-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    padding: 18px;
+    margin-bottom: 12px;
+    border: 1px solid #2E5B60;
+    border-radius: 7px;
+    background-color: #17383D;
+}
+
+.cart-item h3 {
+    margin-bottom: 8px;
+}
+
+.cart-total {
+    font-size: 20px;
+    font-weight: bold;
+    color: #70D5CC !important;
+    margin: 20px 0 30px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    max-width: 420px;
+    margin-bottom: 18px;
+    gap: 6px;
+}
+
+.form-group label {
+    font-weight: bold;
+    color: #E5F2F2;
+}
+
+.form-group input {
+    width: 100%;
+}
+
+.error-message {
+    color: #FF9B9B;
+    font-size: 13px;
+}
+
+#order-message {
+    margin-top: 15px;
+    color: #8FE0B0;
+    font-weight: bold;
+}
+
+[hidden] {
+    display: none !important;
+}
+
