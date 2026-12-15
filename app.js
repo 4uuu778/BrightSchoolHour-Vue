@@ -16,7 +16,7 @@ const app = new Vue({
 
     // Load lessons from MongoDB when the website opens
     created: function () {
-        fetch('http://localhost:3000/api/lessons')
+        fetch('https://m01041660-brightschoolhour.onrender.com/api/lessons')
             .then(response => response.json())
             .then(data => {
                 this.lessons = data;
@@ -157,7 +157,7 @@ const app = new Vue({
             }
 
             try {
-                const response = await fetch('http://localhost:3000/api/orders', {
+                const response = await fetch('https://m01041660-brightschoolhour.onrender.com/api/orders', {
                     method: 'POST',
 
                     headers: {
